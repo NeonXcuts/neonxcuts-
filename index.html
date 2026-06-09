@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeonXcuts | Age 15 Video Editing Team</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;700&display=swap');
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            background: #000;
+            color: #fff;
+            font-family: 'Rajdhani', sans-serif;
+        }
+        
+        /* SIMPLIFIED GLOW - NO HEAVY ANIMATION = NO GLITCH */
+        .neon-text {
+            color: #00f3ff;
+            text-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff;
+            font-weight: 700;
+        }
+        
+        .neon-border {
+            border: 2px solid #00f3ff;
+            box-shadow: 0 0 10px #00f3ff, inset 0 0 10px rgba(0,243,255,0.1);
+        }
+        
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        
+        header {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            background: radial-gradient(circle, rgba(0,243,255,0.08) 0%, rgba(0,0,0,1) 70%);
+        }
+        
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 4rem;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle { font-size: 1.3rem; margin-bottom: 10px; color: #aaa; letter-spacing: 3px; }
+        .age-badge { font-size: 1rem; color: #00ff88; margin-bottom: 30px; letter-spacing: 2px; }
+        
+        .btn {
+            padding: 14px 30px;
+            background: transparent;
+            text-decoration: none;
+            font-weight: 700;
+            letter-spacing: 2px;
+            transition: 0.3s;
+            margin: 10px;
+            display: inline-block;
+            cursor: pointer;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1rem;
+            color: #fff;
+        }
+        
+        .btn:active {
+            background: #00f3ff;
+            color: #000;
+            transform: scale(0.95);
+        }
+        
+        section { padding: 60px 20px; }
+        h2 { font-family: 'Orbitron', sans-serif; font-size: 2.5rem; margin-bottom: 40px; text-align: center; }
+        
+        .card {
+            background: rgba(10, 10, 10, 0.9);
+            padding: 30px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .team {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .team-member { text-align: center; padding: 25px; }
+        .team-member h3 { font-family: 'Orbitron', sans-serif; font-size: 1.4rem; margin-bottom: 15px; }
+        .role { color: #00ff88; font-weight: 700; margin: 10px 0; }
+        .role-desc { color: #aaa; font-size: 0.9rem; }
+        
+        .pricing {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .price-card { text-align: center; padding: 30px 20px; }
+        .price-card h3 { font-family: 'Orbitron', sans-serif; font-size: 1.6rem; margin-bottom: 15px; }
+        .price { font-size: 2.5rem; font-weight: 700; margin: 15px 0; }
+        .price span { font-size: 0.9rem; color: #aaa; }
+        
+        .features { list-style: none; margin: 20px 0; text-align: left; }
+        .features li { padding: 6px 0; border-bottom: 1px solid rgba(0, 243, 255, 0.1); font-size: 0.95rem; }
+        .features li::before { content: '▶ '; margin-right: 8px; color: #00f3ff; }
+        
+        .famepay-badge {
+            background: rgba(0, 243, 255, 0.1);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(0, 243, 255, 0.3);
+            margin-top: 60px;
+        }
+        
+        .credits { font-size: 0.9rem; color: #666; margin-top: 20px; }
+        .credits span { color: #00f3ff; }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            .price { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <h1 class="neon-text">NEONXCUTS</h1>
+            <p class="subtitle">CUT. COLOR. GLOW. REPEAT.</p>
+            <p class="age-badge">AGE 15 CREATIVE TEAM FROM DELHI</p>
+            <div>
+                <a href="#pricing" class="btn neon-border">SEE RATES</a>
+                <a href="#contact" class="btn neon-border">HIRE US</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="neon-text">WHO ARE WE?</h2>
+            <div class="card neon-border">
+                <p style="font-size: 1.1rem; line-height: 1.8; text-align: center;">
+                    We are <span class="neon-text">NeonXcuts</span> - 3 editors, all age 15, from Delhi. 
+                    <br><br>
+                    We don't just edit videos, we make frames glow with neon energy. 
+                    <br><br>
+                    <span class="neon-text">"Made by Gen-Z, for Gen-Z."</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="team">
+        <div class="container">
+            <h2 class="neon-text">THE TEAM</h2>
+            <div class="team">
+                <div class="team-member card neon-border">
+                    <h3 class="neon-text">👑 SHANTANU BHARDWAJ</h3>
+                    <p class="role">1st Editor + Owner</p>
+                    <p class="role-desc">Main Video Editor + Web Developer</p>
+                    <p class="role-desc">Age: 15 | Delhi</p>
+                </div>
+                
+                <div class="team-member card neon-border">
+                    <h3 class="neon-text">✏️ HARIKIRAT SINGH</h3>
+                    <p class="role">2nd Editor</p>
+                    <p class="role-desc">Video Quality Adjustment Editor</p>
+                    <p class="role-desc">Age: 15 | Delhi</p>
+                </div>
+                
+                <div class="team-member card neon-border">
+                    <h3 class="neon-text">✏️ ANKIT KUMAR</h3>
+                    <p class="role">3rd Editor</p>
+                    <p class="role-desc">Logo Editor</p>
+                    <p class="role-desc">Age: 15 | Delhi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <div class="container">
+            <h2 class="neon-text">OUR RATES</h2>
+            
+            <div class="famepay-badge neon-border">
+                <h3 class="neon-text">⚡ PAYMENT: FAMEPAY ONLY ⚡</h3>
+                <p style="margin-top: 10px; color: #aaa;">50% advance to start, 50% after delivery</p>
+                <p style="color: #666; font-size: 0.9rem;">FamePay ID: Coming Soon</p>
+            </div>
+            
+            <div class="pricing">
+                <div class="price-card card neon-border">
+                    <h3 class="neon-text">REELS EDIT</h3>
+                    <div class="price">₹499 <span>/reel</span></div>
+                    <ul class="features">
+                        <li>15-60 seconds</li>
+                        <li>Trendy cuts + transitions</li>
+                        <li>Text animation + SFX</li>
+                        <li>Pro color grade</li>
+                        <li>Delivery: 24-48 hrs</li>
+                    </ul>
+                </div>
+                
+                <div class="price-card card neon-border">
+                    <h3 class="neon-text">FULL VIDEO</h3>
+                    <div class="price">₹2499 <span>/video</span></div>
+                    <ul class="features">
+                        <li>3-10 minutes</li>
+                        <li>YouTube/Tutorial style</li>
+                        <li>Thumbnail included</li>
+                        <li>Pro color grading</li>
+                        <li>2 revisions free</li>
+                        <li>Delivery: 3-5 days</li>
+                    </ul>
+                </div>
+                
+                <div class="price-card card neon-border">
+                    <h3 class="neon-text">LOGO MAKING</h3>
+                    <div class="price">₹799 <span>/logo</span></div>
+                    <ul class="features">
+                        <li>2-3 concepts</li>
+                        <li>Neon/Glow style</li>
+                        <li>PNG + Source file</li>
+                        <li>Transparent background</li>
+                        <li>Delivery: 48 hrs</li>
+                    </ul>
+                </div>
+                
+                <div class="price-card card neon-border">
+                    <h3 class="neon-text">QUALITY ADJUST</h3>
+                    <div class="price">₹299 <span>/video</span></div>
+                    <ul class="features">
+                        <li>Color correction</li>
+                        <li>Noise reduction</li>
+                        <li>Stabilization</li>
+                        <li>Sharpening + Upscale</li>
+                        <li>Delivery: 24 hrs</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="samples">
+        <div class="container">
+            <h2 class="neon-text">OUR WORK</h2>
+            <div class="card neon-border" style="text-align: center;">
+                <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 30px;">
+                    We specialize in <span class="neon-text">Neon Glow Edits</span>, 
+                    <span class="neon-text">Trendy Reels</span>, 
+                    <span class="neon-text">YouTube Videos</span> & 
+                    <span class="neon-text">Logo Design</span>
+                </p>
+                
+                <div class="team">
+                    <div class="team-member card neon-border">
+                        <h3 class="neon-text">🎬 REELS</h3>
+                        <p class="role">Fast cuts + Transitions</p>
+                        <p class="role-desc">Trending audio sync, text animation</p>
+                    </div>
+                    
+                    <div class="team-member card neon-border">
+                        <h3 class="neon-text">📹 YOUTUBE</h3>
+                        <p class="role">Long-form Content</p>
+                        <p class="role-desc">Tutorials, vlogs, gaming edits</p>
+                    </div>
+                    
+                    <div class="team-member card neon-border">
+                        <h3 class="neon-text">🎨 LOGOS</h3>
+                        <p class="role">Neon Brand Identity</p>
+                        <p class="role-desc">Glow effects, modern style</p>
+                    </div>
+                    
+                    <div class="team-member card neon-border">
+                        <h3 class="neon-text">✨ COLOR GRADE</h3>
+                        <p class="role">Pro Quality Adjust</p>
+                        <p class="role-desc">Cinematic looks, 4K upscale</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="neon-text">CONTACT US</h2>
+            <div class="card neon-border" style="text-align: center;">
+                <p style="font-size: 1.2rem; margin-bottom: 30px;">
+                    Got a project? We're online 24/7
+                </p>
+                
+                <!-- CRASH-PROOF BUTTONS - COPY ONLY -->
+                <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px;">
+                    
+                    <button onclick="copyToClipboard('+918882197325', this, '✅ NUMBER COPIED!')" 
+                            class="btn neon-border">
+                        📱 COPY WHATSAPP NUMBER
+                    </button>
+                    
+                    <button onclick="copyToClipboard('neonxcuts@gmail.com', this, '✅ EMAIL COPIED!')" 
+                            class="btn neon-border">
+                        📧 COPY EMAIL
+                    </button>
+                    
+                </div>
+                
+                <div style="margin-top: 30px; padding: 20px; background: rgba(0, 243, 255, 0.05); border-radius: 8px;">
+                    <p style="color: #aaa; margin: 10px 0; font-size: 1.1rem;">
+                        📧 <span class="neon-text" style="user-select: all;">neonxcuts@gmail.com</span>
+                    </p>
+                    <p style="color: #aaa; margin: 10px 0; font-size: 1.1rem;">
+                        💬 <span class="neon-text" style="user-select: all;">+91 88821 97325</span>
+                    </p>
+                    <p style="color: #666; font-size: 0.85rem; margin-top: 15px;">
+                        Tap to select text, then paste in WhatsApp/Gmail
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 <span class="neon-text">NeonXcuts</span>. All rights reserved.</p>
+            <div class="credits">
+                <p style="margin-top: 15px;">
+                    Website Made by <span>Shantanu Bhardwaj</span> | 
+                    Powered by <span>Meta AI</span>
+                </p>
+                <p style="color: #666; font-size: 0.8rem; margin-top: 15px;">
+                    1st Editor: Shantanu Bhardwaj (15) | 
+                    2nd Editor: Harikirat Singh (15) | 
+                    3rd Editor: Ankit Kumar (15)
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function copyToClipboard(text, btn, msg) {
+            navigator.clipboard.writeText(text).then(function() {
+                let original = btn.innerHTML;
+                btn.innerHTML = msg;
+                btn.style.background = '#00f3ff';
+                btn.style.color = '#000';
+                setTimeout(function() {
+                    btn.innerHTML = original;
+                    btn.style.background = 'transparent';
+                    btn.style.color = '#fff';
+                }, 2000);
+            }).catch(function() {
+                alert('Copy failed. Long press to select: ' + text);
+            });
+        }
+    </script>
+</body>
+  </html>
